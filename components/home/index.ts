@@ -1,0 +1,11 @@
+export { Hero } from "./Hero";
+export { TrustBar } from "./TrustBar";
+export { FeaturedCategories } from "./FeaturedCategories";
+export { WhyChooseUs } from "./WhyChooseUs";
+export { FeaturedProducts } from "./FeaturedProducts";
+export { Testimonials } from "./Testimonials";
+export { ServicesPreview } from "./ServicesPreview";
+export { BrandsSection } from "./BrandsSection";
+export { HomeFAQ } from "./HomeFAQ";
+export { LocationSection } from "./LocationSection";
+export { CTASection } from "./CTASection";
